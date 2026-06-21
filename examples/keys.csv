@@ -1,0 +1,13 @@
+bucket,key,version_id
+# Lines starting with '#' and blank lines are ignored.
+# The version_id column is optional — leave it empty for unversioned buckets.
+
+my-bucket,path/to/file1.pdf
+my-bucket,path/to/file2.zip
+my-bucket,reports/2023/q4-summary.txt
+
+# A specific object version (versioned bucket):
+my-bucket,data/snapshot.tar,3HL4kqtJvjVBH40Nrjfkd9p7VzaPv
+
+my-other-bucket,archive/2023/data.tar
+my-other-bucket,backups/db-2023-12-01.sql.gz

@@ -1,0 +1,2 @@
+bucket,key,version_id,original_storage_class,action,status,restore_expiry,error,processed_at
+docs,8151547357.pdf,,STANDARD,COPY_IN_PLACE,TRANSITIONED_TO_IR,,,2026-06-21T11:35:31Z
